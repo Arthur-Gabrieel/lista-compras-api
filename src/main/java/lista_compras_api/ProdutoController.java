@@ -27,7 +27,7 @@ public class ProdutoController {
     }
 
     @DeleteMapping("/{id}")
-    public void deletar(@PathVariable Long Id) {
-        repository.deleteById(Id);
+    public void deletar(@PathVariable Long id) {
+        repository.deleteById(id);
     }
 }

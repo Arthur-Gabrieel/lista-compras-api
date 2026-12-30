@@ -51,4 +51,8 @@ public class Produto {
     public void setGrupoId(Long grupoId) {
         this.grupoId = grupoId;
     }
+     private Double valor;
+
+    public Double getValor() { return valor; }
+    public void setValor(Double valor) { this.valor = valor; }
 }
